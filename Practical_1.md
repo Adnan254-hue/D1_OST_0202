@@ -6,10 +6,12 @@
         *   *Data.sh*
        * **D1**
            *  *Data.txt*
-* _ **/~>cd Desktop**
-* **/Desktop> mkdir NIMS**
-* **/Deshtop> cd NIMS**
-* **/NIMS> mkdir CSE**
-* **/NIMS> cd CSE**
-* **/CSE> touch Data.sh**
-* **/cse
+````bash             
+/~>cd Desktop
+/Desktop> mkdir NIMS
+/Deshtop> cd NIMS
+/NIMS> mkdir CSE
+/NIMS> cd CSE
+/CSE> touch Data.sh
+/cse
+````
